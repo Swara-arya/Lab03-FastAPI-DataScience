@@ -2,8 +2,8 @@
 
 **Lab 3: Creating FastAPI Service with Custom Actions and OpenAPI Specification**
 
-**Student Name:** [Your Name]  
-**Registration Number:** [Your Registration Number]  
+**Student Name:** Swara Arya 
+**Registration Number:** 24215226 
 **Course:** B.Sc. Data Science – Third Year
 
 ## 1. Project Overview
